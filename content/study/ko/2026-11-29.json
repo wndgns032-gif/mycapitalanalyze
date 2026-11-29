@@ -1,0 +1,35 @@
+{
+  "day": 54,
+  "date": "2026-11-29",
+  "track": "rest",
+  "track_title": "주간 복습",
+  "rest_note": "새 내용 없이 이번 주 세트만 다시 봅니다. 5문항 이상 틀렸다면 그 과목을 한 번 더 복습하세요.",
+  "vocab": {
+    "words": [
+      {
+        "w": "deadline",
+        "pos": "명",
+        "mean": "마감일",
+        "ex": "The deadline is next Friday."
+      },
+      {
+        "w": "defective",
+        "pos": "형",
+        "mean": "불량한",
+        "ex": "Return any defective items within 30 days."
+      },
+      {
+        "w": "dispatch",
+        "pos": "동",
+        "mean": "발송하다",
+        "ex": "The order was dispatched yesterday."
+      }
+    ],
+    "confusable": {
+      "a": "complement",
+      "b": "compliment",
+      "diff": "complement = 보완하다 / compliment = 칭찬하다"
+    },
+    "tip": "정답은 동의어 치환 — 지문 단어와 같은 뜻의 다른 표현이 정답입니다."
+  }
+}
