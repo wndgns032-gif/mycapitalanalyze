@@ -1,0 +1,154 @@
+{
+  "day": 57,
+  "date": "2026-12-03",
+  "track": "toeic",
+  "track_title": "TOEIC",
+  "part5": [
+    {
+      "q": "The annual report ____ by the finance department yesterday.",
+      "choices": [
+        "finalized",
+        "will finalize",
+        "was finalized",
+        "has been finalizing"
+      ],
+      "answer": 2,
+      "explain": "‘was finalized’는 과거에 완료된 동작을 나타내는 수동태이며, 문맥상 ‘어제’라는 과거 시점에 맞는다.",
+      "point": "수동태"
+    },
+    {
+      "q": "All employee training modules ____ before the new software rollout.",
+      "choices": [
+        "will be updating",
+        "are being updated",
+        "have updated",
+        "were updated"
+      ],
+      "answer": 3,
+      "explain": "‘were updated’는 과거에 완료된 수동태 형태로, 소프트웨어 도입 전에 이미 진행된 상황을 표현한다.",
+      "point": "수동태"
+    },
+    {
+      "q": "The conference rooms ____ with state‑of‑the‑art video equipment last month.",
+      "choices": [
+        "will be equip",
+        "equipped",
+        "were equipped",
+        "are equipping"
+      ],
+      "answer": 2,
+      "explain": "‘were equipped’는 과거에 수동적으로 이루어진 동작을 나타내며, ‘last month’와 시제가 일치한다.",
+      "point": "수동태"
+    },
+    {
+      "q": "Customer feedback ____ regularly to improve service quality.",
+      "choices": [
+        "will analyze",
+        "analyzes",
+        "was analyzing",
+        "is analyzed"
+      ],
+      "answer": 3,
+      "explain": "‘is analyzed’는 현재 시제의 수동태로, 피드백이 지속적으로 분석된다는 의미를 전달한다.",
+      "point": "수동태"
+    },
+    {
+      "q": "The new marketing strategy ____ by the senior team next quarter.",
+      "choices": [
+        "has implemented",
+        "was implementing",
+        "will be implemented",
+        "implements"
+      ],
+      "answer": 2,
+      "explain": "‘will be implemented’는 미래에 수동적으로 실행될 동작을 나타내어, ‘next quarter’와 어울린다.",
+      "point": "수동태"
+    }
+  ],
+  "part7": {
+    "passage": {
+      "title": "EcoTech Unveils Sustainable Smartphone",
+      "body": "EcoTech announced the launch of its first fully recyclable smartphone, the GreenPhone X, on Tuesday. The phone’s recyclable aluminum frame, which can be completely reclaimed after use, is highlighted as the key sustainability feature. In addition, the device incorporates a modular battery that can be replaced without discarding the entire unit, further reducing electronic waste. The company highlighted its closed-loop manufacturing process, which reuses 80% of the materials from previous models. To support the eco‑friendly initiative, EcoTech has partnered with renewable‑energy providers to power its factories entirely with solar and wind energy. The smartphone is scheduled to hit retail stores worldwide in early March, with a price point comparable to other flagship models. Analysts predict that the GreenPhone X could set a new standard for environmentally responsible consumer electronics."
+    },
+    "questions": [
+      {
+        "q": "What is the main purpose of the article?",
+        "choices": [
+          "To announce the launch of a new sustainable smartphone",
+          "To report EcoTech's financial earnings",
+          "To discuss environmental regulations",
+          "To compare different smartphone brands"
+        ],
+        "answer": 0,
+        "explain": "본문은 EcoTech이 새로 출시한 친환경 스마트폰인 GreenPhone X를 발표한 사실을 중심으로 서술하고 있다.",
+        "evidence": "EcoTech announced the launch of its first fully recyclable smartphone, the GreenPhone X, on Tuesday."
+      },
+      {
+        "q": "Which feature contributes most to the device's sustainability?",
+        "choices": [
+          "5G connectivity",
+          "Fast charging",
+          "High‑resolution camera",
+          "Recyclable aluminum frame"
+        ],
+        "answer": 3,
+        "explain": "본문에서 가장 큰 지속 가능성 요소로 언급된 것은 완전히 회수 가능한 알루미늄 프레임이다.",
+        "evidence": "The phone’s recyclable aluminum frame, which can be completely reclaimed after use, is highlighted as the key sustainability feature."
+      },
+      {
+        "q": "What does the phrase \"closed-loop manufacturing\" mean in the context?",
+        "choices": [
+          "Outsourcing production overseas",
+          "Limiting production to a single factory",
+          "Using only new raw materials",
+          "Reusing a large portion of materials from previous models"
+        ],
+        "answer": 3,
+        "explain": "‘closed-loop manufacturing’은 기존 모델에서 나온 재료를 재사용하는 과정을 의미한다.",
+        "evidence": "The company highlighted its closed-loop manufacturing process, which reuses 80% of the materials from previous models."
+      },
+      {
+        "q": "When will the GreenPhone X be available for purchase?",
+        "choices": [
+          "Immediately after the announcement",
+          "In July",
+          "In early March",
+          "At the end of the year"
+        ],
+        "answer": 2,
+        "explain": "본문에 따르면 제품은 3월 초에 전 세계 매장에서 판매될 예정이다.",
+        "evidence": "The smartphone is scheduled to hit retail stores worldwide in early March, with a price point comparable to other flagship models."
+      }
+    ]
+  },
+  "part5_point": "수동태",
+  "part7_type": "기사문",
+  "vocab": {
+    "words": [
+      {
+        "w": "obsolete",
+        "pos": "형",
+        "mean": "구식의",
+        "ex": "The software is now obsolete."
+      },
+      {
+        "w": "outstanding",
+        "pos": "형",
+        "mean": "미결제의 · 뛰어난",
+        "ex": "Two invoices are still outstanding."
+      },
+      {
+        "w": "oversee",
+        "pos": "동",
+        "mean": "감독하다",
+        "ex": "She oversees the project."
+      }
+    ],
+    "confusable": {
+      "a": "assure",
+      "b": "ensure",
+      "diff": "assure = 사람에게 확신시키다(assure A that) / ensure = 일이 되도록 보장하다(ensure that)"
+    },
+    "tip": "관계대명사: 빈칸 뒤가 불완전하면 which·that, 완전하면 where·when·why입니다."
+  }
+}
