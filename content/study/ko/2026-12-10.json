@@ -1,0 +1,154 @@
+{
+  "day": 62,
+  "date": "2026-12-10",
+  "track": "toeic",
+  "track_title": "TOEIC",
+  "part5": [
+    {
+      "q": "____ the urgent need for a more secure network, the IT department implemented two-factor authentication for all remote employees.",
+      "choices": [
+        "Recognized",
+        "Recognizing",
+        "Recognition",
+        "Recognizes"
+      ],
+      "answer": 1,
+      "explain": "주절의 주어인 IT 부서(the IT department)가 보안 강화의 필요성을 직접 인지하는 능동적 주체이므로 현재분사인 Recognizing이 들어가 분사구문을 완성해야 합니다. 'Because the IT department recognized...'가 축약된 형태입니다.",
+      "point": "분사구문"
+    },
+    {
+      "q": "____ with expanding the regional sales network, Ms. Higgins scheduled visits to five prospective client sites next week.",
+      "choices": [
+        "Tasks",
+        "Tasking",
+        "Tasked",
+        "Task"
+      ],
+      "answer": 2,
+      "explain": "주절의 주어인 Ms. Higgins는 영업망을 확장하는 임무를 부여받은 대상(수동)이므로 과거분사인 Tasked가 적절합니다. '(Being) Tasked with...'에서 Being이 생략된 수동 분사구문입니다.",
+      "point": "분사구문"
+    },
+    {
+      "q": "When ____ the final inspection report, please make sure that all equipment serial numbers are accurately recorded.",
+      "choices": [
+        "compile",
+        "compiles",
+        "compiled",
+        "compiling"
+      ],
+      "answer": 3,
+      "explain": "접속사(When) 뒤에 주어와 be동사(you are)가 생략된 형태의 분사구문입니다. 목적어인 'the final inspection report'를 수반하므로 능동 의미의 현재분사 compiling이 알맞습니다.",
+      "point": "분사구문"
+    },
+    {
+      "q": "The newly renovated auditorium features an advanced acoustics system, ____ audience members to enjoy crystal-clear sound from any seat.",
+      "choices": [
+        "allows",
+        "allowing",
+        "allowed",
+        "allowance"
+      ],
+      "answer": 1,
+      "explain": "완전한 절 뒤에 콤마(,)와 함께 이어지는 연속 동작 및 결과를 나타내는 분사구문 자리입니다. 목적어(audience members)를 취하여 관객들에게 선명한 음질을 즐길 수 있게 해 주는 능동의 의미이므로 현재분사 allowing이 정답입니다.",
+      "point": "분사구문"
+    },
+    {
+      "q": "Unless explicitly ____ otherwise by the project manager, all team members are expected to attend the weekly status meeting in person.",
+      "choices": [
+        "instruct",
+        "instructing",
+        "instructed",
+        "instruction"
+      ],
+      "answer": 2,
+      "explain": "접속사 Unless 뒤에 '주어 + be동사(they are)'가 생략된 분사구문입니다. 주어인 팀원들이 지시를 '받는' 수동의 관계이므로 과거분사 instructed가 와야 자연스럽습니다.",
+      "point": "분사구문"
+    }
+  ],
+  "part7": {
+    "passage": {
+      "title": "Email",
+      "body": "To: All Staff <staff@montroselogistics.com>\nFrom: Rachel Vance <rvance@montroselogistics.com>\nDate: October 14\nSubject: Relocation of the Regional Dispatch Office\n\nDear Montrose Logistics Team,\n\nPlease be advised that our regional dispatch operations will be moving from the third floor of Building A to the newly renovated logistics hub in Building C. The transition is scheduled to take place over the weekend of November 4–5 to minimize any disruption to our daily transport routes.\n\nStarting Monday, November 6, all dispatch coordinators and logistics supervisors should report directly to their new workstations on the first floor of Building C. IT specialists will be on-site throughout the following week to assist with computer setup and phone configurations.\n\nTo prepare for the move, please label all personal items and packed cartons using the blue tags provided by the facilities team by Friday, November 3, at 5:00 P.M. Unlabeled boxes will temporarily be stored in the basement warehouse. If you require additional packing supplies or have specific accessibility concerns, please contact Marcus Brody at extension 402.\n\nThank you for your cooperation during this transition.\n\nBest regards,\nRachel Vance\nFacilities Director"
+    },
+    "questions": [
+      {
+        "q": "What is the main purpose of the email?",
+        "choices": [
+          "To announce an office relocation schedule",
+          "To solicit feedback on a newly renovated facility",
+          "To introduce a newly appointed facilities director",
+          "To notify staff of changes to transport delivery routes"
+        ],
+        "answer": 0,
+        "explain": "이메일 서두에서 지역 배차 부서가 C동으로 이전한다는 계획과 일정을 안내하고 있으므로 (A)가 정답입니다.",
+        "evidence": "Please be advised that our regional dispatch operations will be moving from the third floor of Building A to the newly renovated logistics hub in Building C."
+      },
+      {
+        "q": "When will employees begin working in Building C?",
+        "choices": [
+          "On October 14",
+          "On November 3",
+          "On November 4",
+          "On November 6"
+        ],
+        "answer": 3,
+        "explain": "11월 6일 월요일부터 직원들이 C동 1층의 새 근무지로 바로 출근해야 한다고 명시되어 있습니다.",
+        "evidence": "Starting Monday, November 6, all dispatch coordinators and logistics supervisors should report directly to their new workstations on the first floor of Building C."
+      },
+      {
+        "q": "What will happen to items that are not labeled?",
+        "choices": [
+          "They will be discarded immediately.",
+          "They will be moved to the basement warehouse.",
+          "They will remain on the third floor of Building A.",
+          "They will be inspected by IT specialists."
+        ],
+        "answer": 1,
+        "explain": "이름표가 부착되지 않은 상자들은 지하 창고에 임시 보관될 것이라고 언급되어 있습니다.",
+        "evidence": "Unlabeled boxes will temporarily be stored in the basement warehouse."
+      },
+      {
+        "q": "Why should employees contact Marcus Brody?",
+        "choices": [
+          "To request extra packing materials",
+          "To report an IT system malfunction",
+          "To apply for a dispatch coordinator position",
+          "To update their company phone numbers"
+        ],
+        "answer": 0,
+        "explain": "추가 포장 물품이 필요하거나 접근성 관련 문의가 있을 경우 마커스 브로디에게 연락하라고 안내하고 있습니다.",
+        "evidence": "If you require additional packing supplies or have specific accessibility concerns, please contact Marcus Brody at extension 402."
+      }
+    ]
+  },
+  "part5_point": "분사구문",
+  "part7_type": "이메일",
+  "vocab": {
+    "words": [
+      {
+        "w": "accommodate",
+        "pos": "동",
+        "mean": "수용하다 · 숙박을 제공하다",
+        "ex": "The hotel can accommodate 500 guests."
+      },
+      {
+        "w": "adjacent",
+        "pos": "형",
+        "mean": "인접한",
+        "ex": "The office is adjacent to the station."
+      },
+      {
+        "w": "anticipate",
+        "pos": "동",
+        "mean": "예상하다",
+        "ex": "We anticipate a rise in demand."
+      }
+    ],
+    "confusable": {
+      "a": "economic",
+      "b": "economical",
+      "diff": "economic = 경제의(economy) / economical = 경제적인·절약하는"
+    },
+    "tip": "Part 7은 문서 종류(이메일·공지·광고)를 먼저 파악하면 '목적' 문제가 바로 풀립니다."
+  }
+}
