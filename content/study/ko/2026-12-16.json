@@ -1,0 +1,154 @@
+{
+  "day": 68,
+  "date": "2026-12-16",
+  "track": "toeic",
+  "track_title": "TOEIC",
+  "part5": [
+    {
+      "q": "The manager encouraged the team ____ the report by Friday.",
+      "choices": [
+        "to submit",
+        "to have submitted",
+        "submit",
+        "submitting"
+      ],
+      "answer": 0,
+      "explain": "‘encouraged’ 뒤에는 목적어가 필요하고, 그 목적어는 to부정사 형태인 ‘to submit’가 올바릅니다. 동명사 ‘submitting’은 의미가 달라집니다.",
+      "point": "to부정사와 동명사"
+    },
+    {
+      "q": "She avoids ____ late for meetings.",
+      "choices": [
+        "having been",
+        "be",
+        "to be",
+        "being"
+      ],
+      "answer": 3,
+      "explain": "‘avoid’ 뒤에는 동명사가 와야 하므로 ‘being’이 정답입니다. ‘to be’는 부정사 형태라 어법에 맞지 않습니다.",
+      "point": "to부정사와 동명사"
+    },
+    {
+      "q": "We plan ____ a training session next month.",
+      "choices": [
+        "to have held",
+        "hold",
+        "to hold",
+        "holding"
+      ],
+      "answer": 2,
+      "explain": "‘plan’은 미래의 의도를 나타내며, 그 뒤에 to부정사 ‘to hold’가 따라옵니다. 동명사 ‘holding’은 부적절합니다.",
+      "point": "to부정사와 동명사"
+    },
+    {
+      "q": "He admitted ____ the error in his calculations.",
+      "choices": [
+        "to make",
+        "make",
+        "making",
+        "to have made"
+      ],
+      "answer": 2,
+      "explain": "‘admit’ 뒤에는 동명사가 와야 하므로 ‘making’이 올바른 형태입니다. ‘to make’는 의미가 어색합니다.",
+      "point": "to부정사와 동명사"
+    },
+    {
+      "q": "The company hopes ____ its carbon footprint by 2025.",
+      "choices": [
+        "to reduce",
+        "reducing",
+        "to have reduced",
+        "reduce"
+      ],
+      "answer": 0,
+      "explain": "‘hopes’는 기대를 나타내며, 그 뒤에 to부정사 ‘to reduce’가 와야 합니다. 동명사 ‘reducing’은 어법에 맞지 않습니다.",
+      "point": "to부정사와 동명사"
+    }
+  ],
+  "part7": {
+    "passage": {
+      "title": "Notice: Updated Remote Work Policy",
+      "body": "Effective July 1, 2024, the Company is updating its remote‑work policy. All full‑time employees who have completed at least six months of service may apply to work from home up to three days per week. To be eligible, staff must have a reliable internet connection, a company‑approved laptop, and must attend all mandatory virtual meetings. Employees who wish to participate should submit a Remote Work Request Form to Human Resources by June 20. The form requires a brief description of the work tasks to be performed remotely and a confirmation that the employee’s home workspace meets the ergonomic standards outlined in the Employee Handbook. Managers will review each request and provide a written decision within five business days. Employees whose requests are approved must log their work hours daily using the TimeTracker system and remain reachable during core business hours, 9 a.m. to 4 p.m. local time. Failure to comply with these guidelines may result in revocation of remote‑work privileges."
+    },
+    "questions": [
+      {
+        "q": "By what date must employees submit the Remote Work Request Form?",
+        "choices": [
+          "June 15",
+          "July 1",
+          "May 31",
+          "June 20"
+        ],
+        "answer": 3,
+        "explain": "지문에 ‘by June 20’이라고 명시되어 있어, 정답은 6월 20일입니다. 다른 날짜는 언급되지 않았습니다.",
+        "evidence": "submit a Remote Work Request Form to Human Resources by June 20."
+      },
+      {
+        "q": "How many days per week can eligible employees work from home?",
+        "choices": [
+          "Five",
+          "Three",
+          "Two",
+          "One"
+        ],
+        "answer": 1,
+        "explain": "‘up to three days per week’이라고 적혀 있으므로, 최대 3일이 정답입니다. 이는 정책에서 허용하는 최대 일수입니다.",
+        "evidence": "up to three days per week."
+      },
+      {
+        "q": "During which hours must approved remote workers remain reachable?",
+        "choices": [
+          "7 a.m.‑6 p.m.",
+          "10 a.m.‑3 p.m.",
+          "9 a.m.‑4 p.m.",
+          "8 a.m.‑5 p.m."
+        ],
+        "answer": 2,
+        "explain": "‘core business hours, 9 a.m. to 4 p.m.’라는 문구가 정확히 해당 시간을 제시합니다. 따라서 9시부터 4시까지가 정답입니다.",
+        "evidence": "core business hours, 9 a.m. to 4 p.m."
+      },
+      {
+        "q": "What may happen if an employee does not follow the new guidelines?",
+        "choices": [
+          "Formal warning",
+          "Transfer to another department",
+          "Salary reduction",
+          "Revocation of remote‑work privileges"
+        ],
+        "answer": 3,
+        "explain": "‘may result in revocation of remote‑work privileges’라는 문장이 직접적인 결과를 제시하고 있습니다. 다른 선택지는 언급되지 않았습니다.",
+        "evidence": "may result in revocation of remote‑work privileges."
+      }
+    ]
+  },
+  "part5_point": "to부정사와 동명사",
+  "part7_type": "사내 공지",
+  "vocab": {
+    "words": [
+      {
+        "w": "notify",
+        "pos": "동",
+        "mean": "통지하다",
+        "ex": "Please notify us of any changes."
+      },
+      {
+        "w": "obsolete",
+        "pos": "형",
+        "mean": "구식의",
+        "ex": "The software is now obsolete."
+      },
+      {
+        "w": "outstanding",
+        "pos": "형",
+        "mean": "미결제의 · 뛰어난",
+        "ex": "Two invoices are still outstanding."
+      }
+    ],
+    "confusable": {
+      "a": "advice",
+      "b": "advise",
+      "diff": "advice = 명사 '조언' / advise = 동사 '조언하다'"
+    },
+    "tip": "오답은 '지문에 없는 정보' — 그럴듯해도 지문 근거가 없으면 오답입니다."
+  }
+}
