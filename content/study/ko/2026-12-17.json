@@ -1,0 +1,154 @@
+{
+  "day": 69,
+  "date": "2026-12-17",
+  "track": "toeic",
+  "track_title": "TOEIC",
+  "part5": [
+    {
+      "q": "Apex Logistics announced that ____ quarterly earnings exceeded analysts' expectations due to reduced operating costs.",
+      "choices": [
+        "it",
+        "their",
+        "theirs",
+        "its"
+      ],
+      "answer": 3,
+      "explain": "단수 회사명인 'Apex Logistics'를 받는 소유격 대명사 자리입니다. 뒤에 명사구인 'quarterly earnings'가 이어지므로 명사를 수식하는 단수 소유격 'its'가 정답입니다. 복수 대명사 'their'나 주격 'it'은 빈칸에 적절하지 않습니다.",
+      "point": "대명사 일치"
+    },
+    {
+      "q": "Board members are encouraged to familiarize ____ with the newly proposed corporate governance regulations.",
+      "choices": [
+        "theirs",
+        "their",
+        "themselves",
+        "them"
+      ],
+      "answer": 2,
+      "explain": "주어 'Board members'와 동사 'familiarize'의 목적어가 동일한 대상을 가리키므로 재귀대명사 'themselves'가 와야 합니다. 관용 표현인 'familiarize oneself with(~에 익숙해지다)'로도 자주 출제됩니다. 목적격 'them'은 주어와 다른 제3자를 가리키게 되므로 문맥상 맞지 않습니다.",
+      "point": "대명사 일치"
+    },
+    {
+      "q": "The fuel efficiency of the hybrid sedan is considerably higher than ____ of conventional gasoline models in the same class.",
+      "choices": [
+        "these",
+        "this",
+        "those",
+        "that"
+      ],
+      "answer": 3,
+      "explain": "비교 대상이 되는 앞선 명사구 'The fuel efficiency'를 대신하는 대명사 자리입니다. 비교 구문에서 앞에 나온 단수 명사를 지칭할 때는 'that', 복수 명사를 지칭할 때는 'those'를 사용하므로 단수 명사를 대신하는 'that'이 정답입니다.",
+      "point": "대명사 일치"
+    },
+    {
+      "q": "Although the regional managers submitted the budget revisions late, the committee agreed to review ____ at the next meeting.",
+      "choices": [
+        "they",
+        "their",
+        "it",
+        "them"
+      ],
+      "answer": 3,
+      "explain": "타동사 'review'의 목적어 역할을 하면서 앞에 나온 복수 명사 'the budget revisions'를 대신하는 인칭대명사를 찾아야 합니다. 복수 명사를 받는 목적격 대명사인 'them'이 올바른 정답입니다. 단수 대명사 'it'은 수 일치가 맞지 않습니다.",
+      "point": "대명사 일치"
+    },
+    {
+      "q": "While our engineering department has completed its system audit, the marketing team has not yet begun ____.",
+      "choices": [
+        "them",
+        "theirs",
+        "their",
+        "itself"
+      ],
+      "answer": 1,
+      "explain": "빈칸은 동사 'begun'의 목적어 자리이며, 앞 문맥의 'its system audit'에 상응하는 '마케팅 팀의 시스템 감사(their system audit)'를 가리킵니다. '소유격 + 명사'를 한 단어로 대체할 수 있는 소유대명사 'theirs'가 들어가야 합니다.",
+      "point": "대명사 일치"
+    }
+  ],
+  "part7": {
+    "passage": {
+      "title": "Premium Workspace Solutions at Vanguard Office Suites",
+      "body": "Looking for an inspiring workspace in the heart of downtown? Vanguard Office Suites offers fully furnished private offices, flexible hot desks, and high-tech conference rooms designed to elevate your business. Every membership includes ultra-fast Wi-Fi, unlimited gourmet coffee, and full access to private printing stations. For a limited time, new members who sign a six-month agreement will receive their first month of rent completely free of charge. In addition, members can reserve our multimedia presentation halls at a 30 percent discount. On-site IT support and bilingual receptionists are available from Monday through Saturday to assist with your daily operational needs. Secure underground parking is also provided for all full-time office tenants. Call 555-0194 or visit www.vanguardoffices.com today to schedule a guided facility tour and discover how our spaces can help your company thrive."
+    },
+    "questions": [
+      {
+        "q": "What is the main purpose of the advertisement?",
+        "choices": [
+          "To announce the opening of a downtown coffee shop",
+          "To promote flexible office spaces for rent",
+          "To recruit bilingual administrative staff",
+          "To advertise commercial property for sale"
+        ],
+        "answer": 1,
+        "explain": "지문은 개인 사무실, 핫 데스크, 회의실 등 다양한 형태의 업무 공간 임대 및 회원 혜택을 홍보하고 있습니다. 따라서 '임대용 유연 사무 공간을 홍보하기 위해'가 정답입니다.",
+        "evidence": "Vanguard Office Suites offers fully furnished private offices, flexible hot desks, and high-tech conference rooms designed to elevate your business."
+      },
+      {
+        "q": "How can new clients qualify for one month of free rent?",
+        "choices": [
+          "By signing a six-month contract",
+          "By booking a presentation hall",
+          "By paying for parking in advance",
+          "By scheduling a tour on a weekday"
+        ],
+        "answer": 0,
+        "explain": "6개월 계약을 체결하는 신규 회원에게 첫 달 임대료를 무료로 제공한다는 내용이 명시되어 있습니다. 따라서 6개월 계약을 맺는 것이 조건입니다.",
+        "evidence": "For a limited time, new members who sign a six-month agreement will receive their first month of rent completely free of charge."
+      },
+      {
+        "q": "What service is available to tenants from Monday to Saturday?",
+        "choices": [
+          "Free vehicle maintenance",
+          "Daily catering services",
+          "On-site technical support",
+          "Guided walking tours"
+        ],
+        "answer": 2,
+        "explain": "월요일부터 토요일까지 현장 IT 지원과 이중언어 접수 직원이 운영상의 요구를 지원한다고 명시되어 있습니다. 따라서 현장 기술 지원(On-site technical support)이 정답입니다.",
+        "evidence": "On-site IT support and bilingual receptionists are available from Monday through Saturday to assist with your daily operational needs."
+      },
+      {
+        "q": "Who is eligible for secure underground parking?",
+        "choices": [
+          "All visitors attending seminars",
+          "Members who rent hot desks daily",
+          "Full-time office tenants",
+          "Clients booking meeting rooms by the hour"
+        ],
+        "answer": 2,
+        "explain": "지문 후반부에 안전한 지하 주차장이 모든 상근 사무실 입주자(full-time office tenants)에게 제공된다고 명시되어 있습니다.",
+        "evidence": "Secure underground parking is also provided for all full-time office tenants."
+      }
+    ]
+  },
+  "part5_point": "대명사 일치",
+  "part7_type": "광고·전단",
+  "vocab": {
+    "words": [
+      {
+        "w": "oversee",
+        "pos": "동",
+        "mean": "감독하다",
+        "ex": "She oversees the project."
+      },
+      {
+        "w": "prospective",
+        "pos": "형",
+        "mean": "잠재적인 · 예상되는",
+        "ex": "We met a prospective client."
+      },
+      {
+        "w": "reimburse",
+        "pos": "동",
+        "mean": "상환하다",
+        "ex": "Travel costs will be reimbursed."
+      }
+    ],
+    "confusable": {
+      "a": "personal",
+      "b": "personnel",
+      "diff": "personal = 개인의 / personnel = 직원(인사)"
+    },
+    "tip": "하루 3개씩만 — 한 달이면 90개. 양보다 매일이 훨씬 중요합니다."
+  }
+}
