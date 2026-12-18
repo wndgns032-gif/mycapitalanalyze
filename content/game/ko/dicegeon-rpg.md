@@ -15,7 +15,7 @@ developer: "PANTHERA COMPANY LIMITED"
 genre: "게임, 롤플레잉"
 kind: "game"
 sourceCollection: ""
-upcoming: "true"
+upcoming: false
 langs: "EN,FR,DE,JA,KO,ZH,ES,ZH"
 iap: ""
 requirements: "iOS 15.0+"
