@@ -1,0 +1,154 @@
+{
+  "day": 75,
+  "date": "2026-12-23",
+  "track": "toeic",
+  "track_title": "TOEIC",
+  "part5": [
+    {
+      "q": "____ receiving final approval from the city council, the construction team cannot begin excavation on the new commercial site.",
+      "choices": [
+        "In order to",
+        "Prior to",
+        "Except that",
+        "As well as"
+      ],
+      "answer": 1,
+      "explain": "빈칸 뒤에 명사구(receiving final approval...)가 이어지므로 전치사 또는 전치사구가 와야 합니다. 'Prior to'는 '~에 앞서, ~하기 전에'라는 의미의 전치사구로 문맥상 가장 적절합니다. (B) In order to는 뒤에 동사원형이 오며, (C) Except that은 접속사이므로 오답입니다.",
+      "point": "전치사"
+    },
+    {
+      "q": "Routine maintenance checks are conducted ____ the manufacturing facility every Friday evening to ensure optimal safety.",
+      "choices": [
+        "regarding",
+        "between",
+        "among",
+        "throughout"
+      ],
+      "answer": 3,
+      "explain": "'throughout'은 장소 명사와 함께 쓰여 '~의 전역에, 곳곳에'라는 뜻을 나타내는 전치사입니다. 제조 시설 전체에 걸쳐 정기 점검이 실시된다는 문맥이므로 (B)가 정답입니다. between은 둘 사이에 쓰이며, among은 셋 이상의 복수 명사 앞에 쓰입니다.",
+      "point": "전치사"
+    },
+    {
+      "q": "All financial records must be submitted to the auditing committee ____ the updated federal tax guidelines.",
+      "choices": [
+        "on behalf of",
+        "in exchange for",
+        "in spite of",
+        "in compliance with"
+      ],
+      "answer": 3,
+      "explain": "'in compliance with'는 '~을 준수하여, ~에 따라'라는 뜻의 전치사구로, 개정된 세법 지침에 맞춰 재무 기록을 제출해야 한다는 문맥에 가장 적합합니다. (A)는 '~의 대가로', (C)는 '~을 대표하여', (D)는 '~에도 불구하고'라는 의미입니다.",
+      "point": "전치사"
+    },
+    {
+      "q": "Customers who wish to return damaged merchandise must do so ____ thirty days of the original purchase date.",
+      "choices": [
+        "along",
+        "between",
+        "during",
+        "within"
+      ],
+      "answer": 3,
+      "explain": "기간을 나타내는 명사구(thirty days) 앞에는 기간의 범위를 한정하는 전치사 'within(~ 이내에)'이 적절합니다. during 뒤에는 'the vacation', 'the meeting'과 같이 특정한 사건이나 기간의 명칭이 오므로 오답입니다.",
+      "point": "전치사"
+    },
+    {
+      "q": "Please direct any inquiries ____ the upcoming software migration to Mr. Henderson in the IT department.",
+      "choices": [
+        "toward",
+        "regarding",
+        "without",
+        "beyond"
+      ],
+      "answer": 1,
+      "explain": "'regarding'은 '~에 관하여(about)'라는 의미를 갖는 전치사로, 문의 사항(inquiries)의 대상을 나타내기에 가장 알맞습니다. (B)는 방향(~을 향하여), (C)는 범위나 한계(~을 넘어서), (D)는 결여(~ 없이)를 뜻하므로 문맥상 어색합니다.",
+      "point": "전치사"
+    }
+  ],
+  "part7": {
+    "passage": {
+      "title": "Apex Logistics to Open New Distribution Center in Dallas",
+      "body": "DALLAS (April 12) — Apex Logistics announced on Monday that it will open a new automated distribution center in northern Dallas next month. The 250,000-square-foot facility is expected to significantly reduce delivery times for regional e-commerce orders. According to Chief Executive Officer Marcus Vance, the site was selected primarily because of its proximity to major interstate highways and rail networks.\nConstruction on the facility began eight months ago and was completed two weeks ahead of schedule. The company invested approximately $45 million in advanced robotics and sorting equipment to streamline warehouse operations. As a result, the location will be capable of processing up to 80,000 packages daily.\nApex Logistics also plans to recruit 300 full-time warehouse operators and technical specialists before operations commence on June 1. A virtual job fair will be hosted on the company's website next Thursday for interested applicants."
+    },
+    "questions": [
+      {
+        "q": "What is the main topic of the article?",
+        "choices": [
+          "The appointment of a new corporate executive",
+          "The launch of a regional logistics facility",
+          "A merger between two freight carriers",
+          "An unexpected delay in a building project"
+        ],
+        "answer": 1,
+        "explain": "기사 첫 문장에서 Apex Logistics가 다음 달 댈러스 북부에 새로운 자동화 물류센터를 개장한다고 밝혔으므로, 정답은 (B)입니다.",
+        "evidence": "Apex Logistics announced on Monday that it will open a new automated distribution center in northern Dallas next month."
+      },
+      {
+        "q": "Why was the northern Dallas location chosen?",
+        "choices": [
+          "Its close distance to major transportation routes",
+          "Favorable commercial tax incentives from the city",
+          "The presence of existing warehouse buildings",
+          "Abundant software engineering talent in the area"
+        ],
+        "answer": 0,
+        "explain": "CEO인 Marcus Vance에 따르면 주요 주간 고속도로 및 철도망과의 근접성 때문에 해당 부지가 선정되었다고 언급되어 있으므로 (A)가 정답입니다.",
+        "evidence": "According to Chief Executive Officer Marcus Vance, the site was selected primarily because of its proximity to major interstate highways and rail networks."
+      },
+      {
+        "q": "What is reported about the construction of the facility?",
+        "choices": [
+          "It took several years to finalize.",
+          "It exceeded its allocated budget.",
+          "It was finished earlier than anticipated.",
+          "It was halted due to severe weather."
+        ],
+        "answer": 2,
+        "explain": "물류센터 공사가 예정보다 2주 앞서 완료되었다(completed two weeks ahead of schedule)고 명시되어 있으므로 (C)가 정답입니다.",
+        "evidence": "Construction on the facility began eight months ago and was completed two weeks ahead of schedule."
+      },
+      {
+        "q": "How can prospective employees participate in hiring for the new site?",
+        "choices": [
+          "By submitting a paper resume by mail",
+          "By visiting the Dallas facility in person",
+          "By contacting Marcus Vance directly",
+          "By attending an online employment event"
+        ],
+        "answer": 3,
+        "explain": "기사 마지막 문장에서 관심 있는 지원자를 위해 회사 웹사이트에서 온라인 채용 설명회(virtual job fair)가 열릴 예정이라고 했으므로 (D)가 정답입니다.",
+        "evidence": "A virtual job fair will be hosted on the company's website next Thursday for interested applicants."
+      }
+    ]
+  },
+  "part5_point": "전치사",
+  "part7_type": "기사문",
+  "vocab": {
+    "words": [
+      {
+        "w": "concise",
+        "pos": "형",
+        "mean": "간결한",
+        "ex": "Keep the report concise."
+      },
+      {
+        "w": "accommodate",
+        "pos": "동",
+        "mean": "수용하다 · 숙박을 제공하다",
+        "ex": "The hotel can accommodate 500 guests."
+      },
+      {
+        "w": "adjacent",
+        "pos": "형",
+        "mean": "인접한",
+        "ex": "The office is adjacent to the station."
+      }
+    ],
+    "confusable": {
+      "a": "farther",
+      "b": "further",
+      "diff": "farther = 물리적 거리(더 멀리) / further = 추가의·더 나아가(추상)"
+    },
+    "tip": "정답은 동의어 치환 — 지문 단어와 같은 뜻의 다른 표현이 정답입니다."
+  }
+}
