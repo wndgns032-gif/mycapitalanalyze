@@ -1,0 +1,154 @@
+{
+  "day": 76,
+  "date": "2026-12-24",
+  "track": "toeic",
+  "track_title": "TOEIC",
+  "part5": [
+    {
+      "q": "____ the severe weather conditions, the delivery team managed to fulfill all orders on time.",
+      "choices": [
+        "Despite",
+        "Although",
+        "Even though",
+        "Whereas"
+      ],
+      "answer": 0,
+      "explain": "빈칸 뒤에 주어와 동사를 갖춘 절이 아닌 명사구(the severe weather conditions)가 이어지므로 전치사가 들어가야 합니다. 보기 중 접속사인 (B), (C), (D)를 제외하고 전치사인 (A) Despite가 정답입니다.",
+      "point": "접속사와 전치사 구분"
+    },
+    {
+      "q": "____ Mr. Alvarez completed the quarterly budget report early, he assisted the marketing team with their campaign.",
+      "choices": [
+        "Because of",
+        "Because",
+        "Prior to",
+        "Owing to"
+      ],
+      "answer": 1,
+      "explain": "빈칸 뒤에 주어(Mr. Alvarez)와 동사(completed)를 포함한 완전한 절이 오므로 접속사가 필요합니다. (A), (C), (D)는 명사(구)를 수반하는 전치사이므로 부사절 접속사인 (B) Because가 정답입니다.",
+      "point": "접속사와 전치사 구분"
+    },
+    {
+      "q": "Employees are kindly reminded to wear safety goggles at all times ____ the facility inspection.",
+      "choices": [
+        "during",
+        "while",
+        "whereas",
+        "as if"
+      ],
+      "answer": 0,
+      "explain": "빈칸 뒤에 특정 기간을 나타내는 명사구(the facility inspection)가 위치하므로 전치사가 필요합니다. (B), (C), (D)는 뒤에 주어+동사의 절을 이끄는 접속사이므로 전치사인 (A) during이 정답입니다.",
+      "point": "접속사와 전치사 구분"
+    },
+    {
+      "q": "The contract will not be signed ____ the legal department approves all the proposed amendments.",
+      "choices": [
+        "without",
+        "unless",
+        "except for",
+        "besides"
+      ],
+      "answer": 1,
+      "explain": "빈칸 뒤에 주어(the legal department)와 동사(approves)를 갖춘 완전한 절이 이어지므로 접속사가 들어가야 합니다. (A), (C), (D)는 전치사이며, 조건을 나타내는 접속사인 (B) unless(~하지 않는 한)가 올바릅니다.",
+      "point": "접속사와 전치사 구분"
+    },
+    {
+      "q": "____ rising production costs, Apex Manufacturing maintained its standard retail prices throughout the year.",
+      "choices": [
+        "Even if",
+        "However",
+        "In spite of",
+        "Provided that"
+      ],
+      "answer": 2,
+      "explain": "빈칸 뒤에 동사 없이 명사구(rising production costs)만 있으므로 전치사 구가 들어가야 합니다. (A)와 (D)는 접속사이고 (B)는 접속부사이므로, 양보 의미의 전치사구 (C) In spite of가 정답입니다.",
+      "point": "접속사와 전치사 구분"
+    }
+  ],
+  "part7": {
+    "passage": {
+      "title": "Email and Conference Schedule",
+      "body": "To: All Attendees <attendees@innovatetech.com>\nFrom: Sarah Jenkins <sjenkins@innovatetech.com>\nDate: October 14\nSubject: Annual Technology Summit Schedule Update\n\nDear Attendees,\n\nPlease note that due to a flight delay, Dr. Aris Thorne will switch time slots with Ms. Clara Diaz. Therefore, Dr. Thorne will now lead the afternoon panel rather than the morning seminar. In addition, the networking lunch will be held in the Grand Ballroom as originally planned. If you have dietary restrictions, please notify the registration desk before noon.\n\n***\n\nAnnual Technology Summit – October 18\n\n9:30 AM – 10:45 AM: AI in Healthcare (Room 101) – Speaker: TBA\n11:00 AM – 12:30 PM: Cloud Computing Trends (Room 103) – Speaker: Marcus Vance\n12:30 PM – 1:30 PM: Networking Lunch (Grand Ballroom)\n1:45 PM – 3:15 PM: Cybersecurity Strategies (Auditorium B) – Speaker: TBA\n3:30 PM – 5:00 PM: Future of Mobile App Development (Auditorium A) – Speaker: Elena Rostova"
+    },
+    "questions": [
+      {
+        "q": "Why was the schedule modified?",
+        "choices": [
+          "A speaker's flight was delayed.",
+          "The venue was double-booked.",
+          "Ticket sales were higher than expected.",
+          "An afternoon presenter cancelled."
+        ],
+        "answer": 0,
+        "explain": "이메일에서 발표자의 비행기 연착으로 인해 시간표가 변경되었다고 언급되어 있습니다.",
+        "evidence": "Please note that due to a flight delay, Dr. Aris Thorne will switch time slots with Ms. Clara Diaz."
+      },
+      {
+        "q": "What is indicated about the networking lunch?",
+        "choices": [
+          "It has been rescheduled to 1:00 PM.",
+          "It will take place in the Grand Ballroom.",
+          "It is open only to keynote speakers.",
+          "It requires an extra admission fee."
+        ],
+        "answer": 1,
+        "explain": "이메일에서 네트워킹 점심이 원래 계획대로 Grand Ballroom에서 열릴 것이라고 명시되어 있습니다.",
+        "evidence": "In addition, the networking lunch will be held in the Grand Ballroom as originally planned."
+      },
+      {
+        "q": "Which session will Dr. Aris Thorne most likely lead?",
+        "choices": [
+          "AI in Healthcare",
+          "Cloud Computing Trends",
+          "Cybersecurity Strategies",
+          "Future of Mobile App Development"
+        ],
+        "answer": 2,
+        "explain": "이메일에서 Dr. Thorne이 오전 세미나 대신 오후 패널을 진행할 것이라고 했으며, 일정표에서 오후 미배정(TBA) 세션은 1시 45분에 시작하는 Cybersecurity Strategies입니다.",
+        "evidence": "Therefore, Dr. Thorne will now lead the afternoon panel rather than the morning seminar."
+      },
+      {
+        "q": "What should attendees with special dietary requirements do?",
+        "choices": [
+          "Inform the registration desk before noon.",
+          "Bring their own boxed lunches.",
+          "Contact Sarah Jenkins by phone.",
+          "Speak directly with the hotel catering staff."
+        ],
+        "answer": 0,
+        "explain": "식단 제한 사항이 있는 참석자는 정오 전에 등록 데스크에 알려달라고 안내되어 있습니다.",
+        "evidence": "If you have dietary restrictions, please notify the registration desk before noon."
+      }
+    ]
+  },
+  "part5_point": "접속사와 전치사 구분",
+  "part7_type": "이중 지문(이메일+일정표)",
+  "vocab": {
+    "words": [
+      {
+        "w": "anticipate",
+        "pos": "동",
+        "mean": "예상하다",
+        "ex": "We anticipate a rise in demand."
+      },
+      {
+        "w": "authorize",
+        "pos": "동",
+        "mean": "승인하다 · 권한을 주다",
+        "ex": "Only managers can authorize the payment."
+      },
+      {
+        "w": "comply with",
+        "pos": "동",
+        "mean": "~을 준수하다",
+        "ex": "All staff must comply with the policy."
+      }
+    ],
+    "confusable": {
+      "a": "lend",
+      "b": "borrow",
+      "diff": "lend = 빌려주다(lend A to B) / borrow = 빌리다(borrow A from B)"
+    },
+    "tip": "부정어(not·never·without)에 밑줄 — Part 7에서 부정 표현이 정답의 힌트입니다."
+  }
+}
