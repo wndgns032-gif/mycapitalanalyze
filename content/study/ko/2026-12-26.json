@@ -1,0 +1,115 @@
+{
+  "day": 78,
+  "date": "2026-12-26",
+  "track": "psat",
+  "track_title": "PSAT 자료해석",
+  "type_card": {
+    "name": "순위 변동 추적",
+    "steps": [
+      "풀이 1단계",
+      "2단계",
+      "3단계"
+    ],
+    "pitfall": "증감률을 백분율이 아닌 소수로 착각",
+    "shortcut": "증가량 ÷ 기준값 = 변동 비율"
+  },
+  "problems": [
+    {
+      "title": "수출·수입액 변화",
+      "table": {
+        "headers": [
+          "구분",
+          "2024",
+          "2025"
+        ],
+        "rows": [
+          [
+            "수출액(억 달러)",
+            "120",
+            "150"
+          ],
+          [
+            "수입액(억 달러)",
+            "80",
+            "90"
+          ]
+        ]
+      },
+      "q": "2024년 대비 2025년 수출액의 증가율은?",
+      "choices": [
+        "20",
+        "22",
+        "25",
+        "30",
+        "35"
+      ],
+      "answer": 2,
+      "solution": "2025년 수출액을 2024년 수출액으로 나눈 뒤 1을 빼면 증가율이 된다. 150 ÷ 120 = 1.25, 1.25‑1 = 0.25. 따라서 증가율은 0.25, 즉 25%이다.",
+      "calc_expr": "150/120-1",
+      "calc_value": "0.25"
+    },
+    {
+      "title": "내수 판매액 변화",
+      "table": {
+        "headers": [
+          "구분",
+          "2023",
+          "2024"
+        ],
+        "rows": [
+          [
+            "내수 판매액(억 원)",
+            "200",
+            "260"
+          ],
+          [
+            "온라인 매출(억 원)",
+            "50",
+            "65"
+          ]
+        ]
+      },
+      "q": "2023년 대비 2024년 내수 판매액의 증가율은?",
+      "choices": [
+        "10",
+        "20",
+        "25",
+        "30",
+        "40"
+      ],
+      "answer": 3,
+      "solution": "2024년 내수 판매액을 2023년 내수 판매액으로 나눈 뒤 1을 빼면 증가율이 된다. 260 ÷ 200 = 1.30, 1.30‑1 = 0.30. 따라서 증가율은 0.30, 즉 30%이다.",
+      "calc_expr": "260/200-1",
+      "calc_value": "0.30"
+    }
+  ],
+  "psat_type": "순위 변동 추적",
+  "vocab": {
+    "words": [
+      {
+        "w": "defective",
+        "pos": "형",
+        "mean": "불량한",
+        "ex": "Return any defective items within 30 days."
+      },
+      {
+        "w": "dispatch",
+        "pos": "동",
+        "mean": "발송하다",
+        "ex": "The order was dispatched yesterday."
+      },
+      {
+        "w": "eligible",
+        "pos": "형",
+        "mean": "자격이 있는",
+        "ex": "Only full-time staff are eligible."
+      }
+    ],
+    "confusable": {
+      "a": "economic",
+      "b": "economical",
+      "diff": "economic = 경제의(economy) / economical = 경제적인·절약하는"
+    },
+    "tip": "시제는 시간 부사어를 먼저 — yesterday·since·by the time이 답을 정합니다."
+  }
+}
