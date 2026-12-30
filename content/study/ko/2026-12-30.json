@@ -1,0 +1,154 @@
+{
+  "day": 82,
+  "date": "2026-12-30",
+  "track": "toeic",
+  "track_title": "TOEIC",
+  "part5": [
+    {
+      "q": "The new director of the regional branches ____ to visit our headquarters next Monday.",
+      "choices": [
+        "are planning",
+        "plan",
+        "planning",
+        "plans"
+      ],
+      "answer": 3,
+      "explain": "문장의 주어는 전치사구(of the regional branches)의 수식을 받는 단수 명사 'The new director'입니다. 따라서 단수 주어에 맞추어 단수 동사인 (B) plans가 정답입니다.",
+      "point": "주어-동사 수일치"
+    },
+    {
+      "q": "Analysis of the quarterly consumer surveys ____ that brand loyalty has increased significantly.",
+      "choices": [
+        "indicate",
+        "were indicated",
+        "indicating",
+        "indicates"
+      ],
+      "answer": 3,
+      "explain": "주어는 전치사구의 수식을 받는 단수 명사 'Analysis'이므로 3인칭 단수 동사가 필요합니다. 빈칸 뒤에 목적어 절(that절)이 이어지는 능동태 구조이므로 (A) indicates가 올바릅니다.",
+      "point": "주어-동사 수일치"
+    },
+    {
+      "q": "Neither the marketing manager nor the senior copywriters ____ satisfied with the initial advertisement concept.",
+      "choices": [
+        "was",
+        "is",
+        "were",
+        "has been"
+      ],
+      "answer": 2,
+      "explain": "'Neither A nor B' 구문에서는 동사에 더 가까운 B에 수를 일치시킵니다. 빈칸 앞의 복수 명사 'the senior copywriters'에 일치시켜야 하므로 복수 과거 동사인 (B) were가 정답입니다.",
+      "point": "주어-동사 수일치"
+    },
+    {
+      "q": "Every employee who handles sensitive client records ____ required to complete the data security workshop.",
+      "choices": [
+        "were",
+        "is",
+        "are",
+        "have been"
+      ],
+      "answer": 1,
+      "explain": "'Every + 단수명사'는 단수 취급하므로 주어 'Every employee'에 맞는 단수 동사가 와야 합니다. 관계사절(who handles...)을 제외한 본동사 자리에는 단수 수동태를 완성하는 (B) is가 적절합니다.",
+      "point": "주어-동사 수일치"
+    },
+    {
+      "q": "The shipment of high-precision tools ____ scheduled to arrive at the manufacturing facility tomorrow morning.",
+      "choices": [
+        "have been",
+        "is",
+        "were",
+        "are"
+      ],
+      "answer": 1,
+      "explain": "전치사구(of high-precision tools)의 수식을 받는 주어 핵심어는 단수 명사 'The shipment'입니다. 따라서 단수 동사인 (C) is가 알맞습니다.",
+      "point": "주어-동사 수일치"
+    }
+  ],
+  "part7": {
+    "passage": {
+      "title": "Email",
+      "body": "To: All Staff <allstaff@vanguardtech.com>\nFrom: Sandra Reyes <s.reyes@vanguardtech.com>\nDate: October 14\nSubject: Upcoming Office Renovations and Temporary Relocation\n\nPlease be advised that the planned renovation of our fourth-floor workspace will commence on Monday, October 21. The project aims to create a more collaborative environment by installing ergonomic workstations and updating our network cabling.\n\nDuring the two-week renovation period, all fourth-floor staff members will be temporarily relocated to the conference suites on the second floor. Facilities staff will provide labeled packing boxes by this Thursday afternoon. We ask that you box up all personal items and nonessential paperwork before leaving on Friday, October 18. IT support personnel will assist with moving your desktop computers over the weekend.\n\nPlease note that access to the fourth floor will be strictly prohibited while construction is underway to ensure everyone's safety. If you have any questions or require special accommodations during the relocation, please contact me directly at extension 402. Thank you for your cooperation and patience."
+    },
+    "questions": [
+      {
+        "q": "What is the main purpose of the email?",
+        "choices": [
+          "To announce temporary work arrangements",
+          "To solicit bids for a renovation project",
+          "To recruit new IT support personnel",
+          "To establish a new safety committee"
+        ],
+        "answer": 0,
+        "explain": "이메일은 4층 사무실 리모델링 공사 기간 동안 2층 회의실로 임시 이전하는 일정과 지침을 공지하고 있습니다. 따라서 임시 근무 계획을 안내하는 (A)가 정답입니다.",
+        "evidence": "During the two-week renovation period, all fourth-floor staff members will be temporarily relocated to the conference suites on the second floor."
+      },
+      {
+        "q": "What are employees instructed to do before Friday, October 18?",
+        "choices": [
+          "Disconnect their desktop computers",
+          "Reserve a conference room on the second floor",
+          "Pack their personal belongings",
+          "Submit a request for ergonomic furniture"
+        ],
+        "answer": 2,
+        "explain": "작성자는 10월 18일 금요일 퇴근 전까지 개인 소지품과 불필요한 서류를 상자에 담아 둘 것을 요청하고 있습니다. 그러므로 (C)가 정답입니다.",
+        "evidence": "We ask that you box up all personal items and nonessential paperwork before leaving on Friday, October 18."
+      },
+      {
+        "q": "Who will handle the transfer of computer equipment?",
+        "choices": [
+          "External contractors",
+          "The facilities team",
+          "Fourth-floor staff members",
+          "IT support staff"
+        ],
+        "answer": 3,
+        "explain": "주말 동안 IT 지원 인력이 데스크톱 컴퓨터 이전을 지원할 것이라고 명시되어 있습니다. 따라서 정답은 (D)입니다.",
+        "evidence": "IT support personnel will assist with moving your desktop computers over the weekend."
+      },
+      {
+        "q": "Why is access to the fourth floor restricted during the project?",
+        "choices": [
+          "To protect confidential company records",
+          "To prevent interference with the network cabling",
+          "To ensure the safety of employees",
+          "To allow deep cleaning of the carpets"
+        ],
+        "answer": 2,
+        "explain": "공사가 진행되는 동안 모든 사람의 안전을 확보하기 위해 4층 출입이 엄격히 금지된다고 설명되어 있습니다. 따라서 (C)가 정답입니다.",
+        "evidence": "Please note that access to the fourth floor will be strictly prohibited while construction is underway to ensure everyone's safety."
+      }
+    ]
+  },
+  "part5_point": "주어-동사 수일치",
+  "part7_type": "이메일",
+  "vocab": {
+    "words": [
+      {
+        "w": "outstanding",
+        "pos": "형",
+        "mean": "미결제의 · 뛰어난",
+        "ex": "Two invoices are still outstanding."
+      },
+      {
+        "w": "oversee",
+        "pos": "동",
+        "mean": "감독하다",
+        "ex": "She oversees the project."
+      },
+      {
+        "w": "prospective",
+        "pos": "형",
+        "mean": "잠재적인 · 예상되는",
+        "ex": "We met a prospective client."
+      }
+    ],
+    "confusable": {
+      "a": "loose",
+      "b": "lose",
+      "diff": "loose = 헐렁한(형용사) / lose = 잃다(동사)"
+    },
+    "tip": "단어는 문장째로 외우기 — 뒤 명사까지 묶어 외우면 Part 7에서 그대로 보입니다."
+  }
+}
