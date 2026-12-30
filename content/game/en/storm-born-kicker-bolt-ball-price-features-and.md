@@ -15,7 +15,7 @@ developer: "MUHAMMAD ALI KHAN"
 genre: "Games, Roleplaying, Action, Entertainment"
 kind: "game"
 sourceCollection: ""
-upcoming: "true"
+upcoming: false
 langs: "EN"
 iap: ""
 requirements: "iOS 15.0+"
