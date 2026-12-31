@@ -1,0 +1,154 @@
+{
+  "day": 83,
+  "date": "2026-12-31",
+  "track": "toeic",
+  "track_title": "TOEIC",
+  "part5": [
+    {
+      "q": "As soon as the accounting team _______ the quarterly audit, the final financial summary will be distributed to shareholders.",
+      "choices": [
+        "completes",
+        "completed",
+        "will complete",
+        "had completed"
+      ],
+      "answer": 0,
+      "explain": "시간이나 조건을 나타내는 부사절(As soon as ~)에서는 미래의 일이라도 미래 시제 대신 현재 시제를 사용합니다. 주절에 미래 시제(will be distributed)가 사용되었으므로 부사절의 빈칸에는 3인칭 단수 현재형인 completes가 와야 합니다.",
+      "point": "시제 일치"
+    },
+    {
+      "q": "When Mr. Henderson was the director of marketing, he regularly _______ focus group interviews to evaluate customer reactions.",
+      "choices": [
+        "conducts",
+        "conducted",
+        "will conduct",
+        "is conducting"
+      ],
+      "answer": 1,
+      "explain": "부사절의 동사가 과거형(was)으로 과거의 특정 기간을 나타내고 있으므로, 주절에도 과거 시제가 들어가야 자연스럽습니다. 따라서 과거 시제 동사인 conducted가 정답입니다.",
+      "point": "시제 일치"
+    },
+    {
+      "q": "Vertex Logistics _______ its delivery network extensively since it acquired a regional freight provider last year.",
+      "choices": [
+        "expands",
+        "will expand",
+        "has expanded",
+        "had been expanding"
+      ],
+      "answer": 2,
+      "explain": "'since + 과거 시점/절(acquired... last year)'은 '과거의 한 시점 이래로 지금까지'를 의미하므로 주절에는 현재완료 시제가 와야 합니다. 따라서 주어 Vertex Logistics와 어울리는 현재완료형 has expanded가 정답입니다.",
+      "point": "시제 일치"
+    },
+    {
+      "q": "Before Ms. Tanaka moved to the Chicago branch last month, she _______ at the headquarters for nearly eight years.",
+      "choices": [
+        "works",
+        "will work",
+        "had worked",
+        "is working"
+      ],
+      "answer": 2,
+      "explain": "시카고 지사로 옮긴 시점(moved)이 과거이며, 그 이전부터 본사에서 일해 온 동작의 지속을 나타내므로 과거완료 시제(had + p.p.)가 적합합니다. 따라서 had worked가 정답입니다.",
+      "point": "시제 일치"
+    },
+    {
+      "q": "By the time the renovated auditorium opens in November, the maintenance crew _______ the audiovisual upgrades.",
+      "choices": [
+        "completed",
+        "will have completed",
+        "has completed",
+        "was completing"
+      ],
+      "answer": 1,
+      "explain": "'By the time + 현재 시제(opens)'는 미래의 특정 시점을 기준점으로 제시하는 표현입니다. 따라서 주절에는 기준이 되는 미래 시점 이전에 완료될 동작을 나타내는 미래완료 시제(will have + p.p.)가 들어가야 합니다.",
+      "point": "시제 일치"
+    }
+  ],
+  "part7": {
+    "passage": {
+      "title": "Notice: Scheduled IT Infrastructure Upgrade and Server Downtime",
+      "body": "Please be advised that the Information Technology Department will perform a major system upgrade this weekend to enhance internal network security and data processing speed. Consequently, all enterprise servers, including the employee intranet portal and shared network drives, will be temporarily unavailable from 10:00 P.M. on Friday, October 20, until 6:00 A.M. on Sunday, October 22.\n\nDuring this maintenance window, staff members will not be able to access work email accounts remotely. Anyone planning to work over the weekend should download necessary files to their local desktop drives beforehand. In addition, please ensure that all active workstations are fully logged out and shut down before leaving the office on Friday afternoon.\n\nNormal system operations are expected to resume promptly by 7:00 A.M. on Monday, October 23. If you encounter any technical issues after the upgrade, please contact the IT Help Desk at extension 4040. Thank you for your cooperation and understanding."
+    },
+    "questions": [
+      {
+        "q": "What is the primary purpose of the notice?",
+        "choices": [
+          "To announce a temporary interruption in IT services",
+          "To recruit technicians for the IT Help Desk",
+          "To introduce a newly appointed network manager",
+          "To request feedback on office computer equipment"
+        ],
+        "answer": 0,
+        "explain": "공지문은 주말 동안 진행될 네트워크 보안 및 속도 개선 작업을 위한 서버 중단 일정을 알리고 있습니다. 따라서 IT 서비스의 일시적 중단에 대해 알리는 A가 정답입니다.",
+        "evidence": "Consequently, all enterprise servers, including the employee intranet portal and shared network drives, will be temporarily unavailable from 10:00 P.M. on Friday, October 20, until 6:00 A.M. on Sunday, October 22."
+      },
+      {
+        "q": "When will remote access to work email be restricted?",
+        "choices": [
+          "Starting at 7:00 A.M. on Monday",
+          "Throughout the weekend maintenance period",
+          "Immediately after Friday afternoon meetings",
+          "For the entire month of October"
+        ],
+        "answer": 1,
+        "explain": "공지문의 두 번째 단락에서 점검 기간 동안 원격 이메일 접속이 불가능하다고 명시하고 있습니다. 점검 기간은 주말 전체에 해당하므로 B가 정답입니다.",
+        "evidence": "During this maintenance window, staff members will not be able to access work email accounts remotely."
+      },
+      {
+        "q": "What are employees instructed to do before leaving on Friday?",
+        "choices": [
+          "Back up all data to an external hard drive",
+          "Report to the IT Help Desk in person",
+          "Shut down their office computers completely",
+          "Submit their overtime requests for approval"
+        ],
+        "answer": 2,
+        "explain": "지문에서 금요일 오후 퇴근 전에 모든 컴퓨터에서 로그아웃하고 전원을 완전히 꺼 둘 것을 당부하고 있습니다. 따라서 C가 정답입니다.",
+        "evidence": "In addition, please ensure that all active workstations are fully logged out and shut down before leaving the office on Friday afternoon."
+      },
+      {
+        "q": "What should employees do if they experience issues on Monday?",
+        "choices": [
+          "Call extension 4040",
+          "Restart the central server",
+          "Visit a local repair shop",
+          "Send an email to the director"
+        ],
+        "answer": 0,
+        "explain": "업그레이드 이후 기술적인 문제가 발생할 경우 내선 번호 4040번의 IT 헬프 데스크로 문의하라고 안내되어 있습니다. 따라서 A가 정답입니다.",
+        "evidence": "If you encounter any technical issues after the upgrade, please contact the IT Help Desk at extension 4040."
+      }
+    ]
+  },
+  "part5_point": "시제 일치",
+  "part7_type": "사내 공지",
+  "vocab": {
+    "words": [
+      {
+        "w": "reimburse",
+        "pos": "동",
+        "mean": "상환하다",
+        "ex": "Travel costs will be reimbursed."
+      },
+      {
+        "w": "remittance",
+        "pos": "명",
+        "mean": "송금",
+        "ex": "Remittance must arrive by the 15th."
+      },
+      {
+        "w": "renovation",
+        "pos": "명",
+        "mean": "개보수",
+        "ex": "The renovation takes six weeks."
+      }
+    ],
+    "confusable": {
+      "a": "complement",
+      "b": "compliment",
+      "diff": "complement = 보완하다 / compliment = 칭찬하다"
+    },
+    "tip": "Part 5는 품사 문제가 절반 — 빈칸 앞뒤 품사만 확인하면 3초컷입니다."
+  }
+}
